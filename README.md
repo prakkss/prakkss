@@ -24,6 +24,3 @@ First Year Undergraduate Student
 - Strengthening programming fundamentals  
 - Understanding robotics systems and embedded hardware  
 - Working on small technical and academic projects to build practical experience
-
-## Contact
-GitHub: https://github.com/yourusername
